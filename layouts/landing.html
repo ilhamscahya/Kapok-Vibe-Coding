@@ -5,13 +5,19 @@
 <!-- -->
 {{ end }}
 {{ define "footer" }}
-<!-- -->
+<footer class="landing-footer">
+  <div class="landing-footer-inner">
+    <span>{{ .Site.Copyright }}</span>
+    <span class="landing-footer-meta">Spec-Driven Development</span>
+  </div>
+</footer>
 {{ end }}
 
 {{ define "header" }}
 <div class="landing-header-bar">
   <a class="landing-brand" href="{{ .Site.Home.RelPermalink }}">
-    <span>{{ .Site.Title }}</span>
+    <span class="landing-brand-title">{{ .Site.Title }}</span>
+    <span class="landing-brand-edition">ED. 2026</span>
   </a>
   <div class="landing-header-right">
     <nav aria-label="Navigasi utama">
