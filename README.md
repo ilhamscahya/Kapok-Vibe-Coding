@@ -1,12 +1,36 @@
-# Hugo-Book Starter
+# Kapok Vibe Coding
 
-This is a template repository to bootstrap your documentation site with Hugo-Book theme. It contains minimal configured from the start hugo site.
-1. To use this repository create a new repository from this template
-2. Run `git clone --recurse-submodules --shallow-submodules https://github.com/{org/user}/{repository}`
-3. Enter newly created directory `cd {repository}`
-4. Run hugo `hugo server`
+**Ngoding Tanpa Halu — Implementasi Spec Biar AI Gak Halu**
 
-And you are ready to write docs!
+*E-book* berbahasa Indonesia tentang **Spec-Driven Development** bersama AI, dibangun menggunakan [Hugo](https://gohugo.io/) dan tema [hugo-book](https://github.com/alex-shpak/hugo-book).
 
-# Configuration options
-Please refer to [Hugo Documentation](https://gohugo.io/configuration/) and [Theme Source](https://github.com/alex-shpak/hugo-book/blob/main/exampleSite/hugo.yaml#L70)
+- **Situs**: https://ilhamscahya.github.io/Kapok-Vibe-Coding/
+
+## Menjalankan Secara Lokal
+
+Membutuhkan **Hugo Extended**.
+
+```bash
+# Clone beserta submodule tema
+git clone --recurse-submodules https://github.com/ilhamscahya/Kapok-Vibe-Coding.git
+cd Kapok-Vibe-Coding
+
+# Jalankan server lokal (termasuk draft)
+hugo server -D
+```
+
+Jika tema `themes/hugo-book` belum terunduh:
+
+```bash
+git submodule update --init --recursive
+```
+
+## Build Produksi
+
+```bash
+hugo --gc --minify
+```
+
+## Lisensi
+
+© 2026 Ilham Cahya Suherman. Konten dilisensikan di bawah [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,0 +1,89 @@
+/* Custom styles for Kapok Vibe Coding */
+
+/* --- Hero Layout --- */
+.hero-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+@media screen and (min-width: 600px) {
+  .hero-wrapper {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+  }
+}
+
+.hero-cover {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid var(--gray-200);
+  padding: 3px;
+  background: var(--body-background);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 599px) {
+  .hero-cover {
+    width: 120px;
+  }
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-content h1 {
+  margin: 0 0 0.35rem 0;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.2;
+}
+
+.hero-content p {
+  margin: 0 0 1rem 0;
+  opacity: 0.85;
+  font-size: 1rem;
+}
+
+/* --- Content Cards Grid --- */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media screen and (min-width: 680px) {
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+.info-card {
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 1.25rem 1.35rem;
+}
+
+.info-card h3 {
+  margin: 0 0 0.6rem 0;
+  font-size: 1.05rem;
+}
+
+.info-card p {
+  margin: 0 0 0.65rem 0;
+}
+
+.info-card p:last-child {
+  margin-bottom: 0;
+}

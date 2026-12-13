@@ -1,20 +1,30 @@
 ---
+title: Ngoding Tanpa Halu
+description: E-book tentang Spec-Driven Development — implementasi spec biar AI gak halu saat membangun produk.
 layout: landing
+images:
+  - cover.jpg
 ---
 
-<div class="book-hero">
+<div class="hero-wrapper">
+  <img class="hero-cover" src="cover.jpg" alt="Sampul Buku Ngoding Tanpa Halu">
 
-# Documentation {anchor=false}
-This content is rendered from `content/index.md`
-
-{{<button href="/docs/">}}Action{{</button>}}
-
+  <div class="hero-content">
+    <h1>Ngoding Tanpa Halu</h1>
+    <p>Implementasi Spec Biar AI Gak Halu</p>
+    <a class="book-btn" href="docs/">Baca sekarang</a>
+  </div>
 </div>
 
-{{% columns %}}
-- ## Nunc infans rigidique etiam
-  Lorem markdownum quondam mediamque visis aevi, peregrinaeque Aeacidae, vita vos? Iacet exhortatus picta plures; placet Pandrose tremescere; mediis aera enim resonat scinditur dea nocuit fabrilis est per. Signum pater paventes pectore maris humo, aegide illos religarat si! Romana secutis erat, cum omnia vincere virtutem nomine ascensu poenas? Gradus cum quoque potitur.
+<div class="info-grid">
+  <div class="info-card">
+    <h3>👋 Selamat Datang!</h3>
+    <p>Halo! Terima kasih sudah berkunjung. Saya menulis <em>e-book</em> ini untuk berbagi pengalaman dalam membangun produk di era AI. Kontennya ditulis bertahap dan terus diperbarui.</p>
+  </div>
 
-- ## Carmina fallacia polluit lenta
-  Lorem markdownum, omnes exire lumen noctis concava multaque fieri inplevere oculi *nisi sua* subigebat iamque? Herse sum `hardBox`, pervenit linguae altera. Clymenen magna illi latera parent omnia felicia ter bifurcum nulla atque alta cannas ita? Pariter stetit carina adspexerit spargentem festa concrevit `process_upnp` primos! Huic et sulphure paelice iuppiter vitat quem genitas, fera vertice relinque.
-{{% /columns %}}
+  <div class="info-card">
+    <h3>💡 Mengapa Buku Ini Ada?</h3>
+    <p>Awalnya kami skeptis dengan <em>agentic coding</em>. <em>Vibe coding</em> membuktikan AI lihai membuat program yang <strong>tampak</strong> bagus, tapi meleset dari kebutuhan nyata hingga revisi tak kunjung habis.</p>
+    <p>Lewat <strong>Spec-Driven Development</strong>, kami menyusun spesifikasi yang jelas sebelum eksekusi bersama AI. Buku ini merekam catatan perjalanan, keberhasilan, dan kegagalan kami.</p>
+  </div>
+</div>

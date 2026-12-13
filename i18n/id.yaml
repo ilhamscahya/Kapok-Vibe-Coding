@@ -1,0 +1,11 @@
+- id: Search
+  translation: Cari
+
+- id: Edit this page
+  translation: Sunting halaman ini
+
+- id: Last modified by
+  translation: Terakhir diperbarui oleh
+
+- id: bookSearchConfig
+  translation: '{}'
