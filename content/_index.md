@@ -1,6 +1,6 @@
 ---
 title: Ngoding Tanpa Halu
-description: E-book tentang Spec-Driven Development — implementasi spec biar AI gak halu saat membangun produk.
+description: Catatan praktik Spec-Driven Development biar coding agent gak halu dan gak muter-muter di revisi.
 layout: landing
 images:
   - cover.jpg
@@ -15,10 +15,10 @@ images:
   </figure>
 
   <div class="hero-content">
-    <p class="hero-kicker">Monograf Terbuka · Spec-Driven Development</p>
+    <p class="hero-kicker">E-Book · Spec-Driven Development</p>
     <h1>Ngoding Tanpa Halu</h1>
-    <p class="hero-subtitle">Implementasi Spec Biar AI Gak Halu</p>
-    <p class="hero-lead">Catatan praktis membangun produk bersama <em>coding agent</em> secara terstruktur—mengganti tebak-tebakan <em>vibe coding</em> dengan spesifikasi yang jelas sebelum satu baris kode pun ditulis.</p>
+    <p class="hero-subtitle">Implementasi spec biar AI gak halu.</p>
+    <p class="hero-lead">AI jago bikin kode yang kelihatan rapi, tapi sering melenceng dari yang diminta. Buku ini merangkum cara kami menjaga <em>coding agent</em> tetap di jalur pakai spesifikasi tertulis.</p>
     <div class="hero-actions">
       <a class="book-btn hero-btn-primary" href="docs/">Mulai Membaca <span aria-hidden="true">&rarr;</span></a>
       <a class="book-btn hero-btn-secondary" href="#daftar-isi">Daftar Isi</a>
@@ -30,7 +30,7 @@ images:
       </div>
       <div>
         <dt>Status</dt>
-        <dd>Ditulis Bertahap</dd>
+        <dd>Masih Ditulis</dd>
       </div>
       <div>
         <dt>Bahasa</dt>
@@ -43,18 +43,16 @@ images:
 <section class="editorial-section">
   <div class="section-header">
     <span class="section-index">01</span>
-    <h2>Latar Belakang</h2>
+    <h2>Kenapa Buku Ini Ditulis</h2>
   </div>
   <div class="editorial-columns">
     <div class="editorial-col">
-      <h3>Mengapa Buku Ini Ada</h3>
-      <p>Awalnya kami skeptis dengan <em>agentic coding</em>. <em>Vibe coding</em> membuktikan AI lihai membuat program yang <strong>tampak</strong> bagus, tapi meleset dari kebutuhan nyata hingga revisi tak kunjung habis.</p>
-      <p>Lewat <strong>Spec-Driven Development</strong>, kami menyusun spesifikasi yang jelas sebelum eksekusi bersama AI. Buku ini merekam catatan perjalanan, keberhasilan, dan kegagalan kami di lapangan.</p>
+      <h3>Masalahnya</h3>
+      <p>Awalnya kami skeptis sama <em>agentic coding</em>. Pas dicoba lewat <em>vibe coding</em>, prototipe memang cepat jadi. Tapi begitu proyeknya membesar, AI mulai ngarang asumsi sendiri, ngerusak fitur yang sudah jalan, dan bikin revisi muter-muter.</p>
     </div>
     <div class="editorial-col editorial-col-ruled">
-      <h3>Catatan Penulis</h3>
-      <p>Halo, terima kasih sudah berkunjung. <em>E-book</em> ini ditulis untuk berbagi pengalaman nyata membangun produk di era AI—tanpa <em>hype</em> berlebih, fokus pada pola kerja yang bisa diulang.</p>
-      <p>Kontennya terbuka, gratis, dan diperbarui bertahap seiring temuan baru dari proyek-proyek nyata.</p>
+      <h3>Pendekatannya</h3>
+      <p>Obatnya ternyata bukan <em>prompt</em> yang makin panjang, tapi <em>spec</em> yang jelas. Lewat <strong>Spec-Driven Development</strong>, aturan main ditulis dulu sebelum AI mulai ngoding. Buku ini berisi catatan praktik, template, dan kegagalan kami di proyek nyata.</p>
     </div>
   </div>
 </section>
@@ -62,16 +60,16 @@ images:
 <section class="editorial-section">
   <div class="section-header">
     <span class="section-index">02</span>
-    <h2>Untuk Siapa &amp; Cara Baca</h2>
+    <h2>Cocok Buat Siapa</h2>
   </div>
   <div class="editorial-columns">
     <div class="editorial-col">
-      <h3>Developer &amp; Builder</h3>
-      <p>Untuk kamu yang sudah mencoba <em>AI coding assistant</em> atau <em>coding agent</em>, tapi capek menghadapi hasil yang melenceng, <em>regression</em>, atau siklus revisi yang berputar-putar.</p>
+      <h3>Yang Sudah Kapok</h3>
+      <p>Buat kamu yang sehari-hari pakai <em>AI coding assistant</em> atau <em>coding agent</em>, tapi capek jadi tukang review kode yang gak sesuai kebutuhan dan sering kena <em>regression</em>.</p>
     </div>
     <div class="editorial-col editorial-col-ruled">
-      <h3>Edisi Terbuka</h3>
-      <p>Diterbitkan bebas di bawah lisensi <strong>CC BY-SA 4.0</strong>. Bab-bab baru ditambahkan berkala lengkap dengan contoh praktik dan template spesifikasi yang bisa langsung dipakai di repositorimu.</p>
+      <h3>Isi &amp; Format</h3>
+      <p>Langsung ke praktik: cara nulis spec yang gak bikin AI bingung, memecah task supaya konteks gak bocor, plus contoh template yang bisa langsung dipakai di repo kerjamu.</p>
     </div>
   </div>
 </section>

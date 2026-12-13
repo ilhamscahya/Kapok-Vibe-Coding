@@ -5,9 +5,11 @@ weight: 1
 
 # Pengantar
 
-Selamat datang di **Ngoding Tanpa Halu: Implementasi Spec Biar AI Gak Halu** (*Kapok Vibe Coding*).
+Buku ini lahir dari rasa kapok.
 
-Buku ini mendokumentasikan praktik **Spec-Driven Development** bersama AI—mulai dari mengapa *vibe coding* sering berujung revisi tanpa akhir, hingga cara menyusun spesifikasi yang terstruktur agar AI menghasilkan kode yang tepat sasaran.
+*Vibe coding* terasa ajaib di jam pertama: ketik beberapa kalimat, aplikasi langsung jalan. Tapi begitu masuk fitur beneran, AI mulai menebak-nebak, mengubah kode yang tidak diminta, dan revisi berubah jadi lingkaran setan.
+
+Di **Ngoding Tanpa Halu**, kami merangkum cara kerja **Spec-Driven Development** yang kami pakai sehari-hari bersama *coding agent*. Fokusnya sederhana: tulis spesifikasi yang tegas dulu, baru biarkan AI mengeksekusi.
 
 > [!NOTE]
-> *E-book* ini sedang ditulis secara bertahap dan akan terus diperbarui. Bab-bab baru akan ditambahkan secara berkala di menu samping.
+> Buku ini masih dalam proses penulisan. Bab baru akan langsung muncul di menu samping begitu selesai.
