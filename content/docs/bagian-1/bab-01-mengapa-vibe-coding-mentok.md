@@ -11,26 +11,37 @@ draft: true
 > **Target panjang:** ~3.500 kata | **Gaya bahasa:** Semi-formal profesional | **Pendekatan:** Kasus umum & contoh mikro bervariasi.
 
 <!--
-PANDUAN PEMBUKA BAB (~200–300 kata)
-Tujuan: Langsung menangkap perhatian pembaca (Engineer, Tech Lead, PM) dan mengunci posisi buku: tidak anti-vibe coding, tapi membahas titik batasnya.
+PANDUAN PEMBUKA BAB (~200 kata)
+Tujuan: Langsung menangkap perhatian pembaca (Engineer, Tech Lead, PM) agar sesuai judul bab sekaligus mengunci posisi buku: tidak anti-AI dan tidak anti-vibe coding.
 Poin yang bisa diangkat:
-- Gambaran momen "ajaib" saat pertama kali mencoba vibe coding (prototipe jalan dalam hitungan jam).
-- Kontras: apa yang terjadi ketika aplikasi itu bukan lagi demo akhir pekan, melainkan produk nyata dengan pengguna dan aturan bisnis yang terus bertambah.
-- Kalimat tesis bab ini: masalahnya bukan pada kemampuan AI menulis kode, melainkan cara kita bekerja dengannya.
+- Paradoks vibe coding: terasa ajaib saat membuat prototipe di jam pertama, tapi mulai melelahkan ketika berubah menjadi produk nyata dengan pengguna dan aturan bisnis yang terus bertambah.
+- Janji bab ini: memahami mengapa tim kecil kini sulit mengabaikan AI, di titik mana vibe coding mentok, serta peta cara kerja dan pembagian peran yang lebih sehat.
 -->
 
-## 1. Ilusi Kecepatan di Jam Pertama
+## 1. Ketika AI Mengubah Kalkulasi Tim Kecil
+
+<!--
+TARGET: ~600 kata
+Fokus: Panggung latar mengapa AI menjadi kebutuhan realistis bagi tim perangkat lunak—tanpa meremehkan rekayasa perangkat lunak tradisional.
+Kerangka alur argumen:
+1. Batas kapasitas kerja manual di tim kecil (mis. 2–5 orang): bukan soal tim tidak mampu, melainkan keterbatasan waktu dan tenaga (bottleneck kapasitas). Banyak pekerjaan penting akhirnya terus tertunda—merapikan sistem warisan (legacy), mengganti proses manual/spreadsheet menjadi aplikasi, atau membangun modul internal—karena biaya implementasinya terlalu tinggi dibanding jumlah orang.
+2. Pergeseran kalkulasi berkat AI: coding agent memangkas biaya penulisan kode rutin, boilerplate, dan eksperimen awal secara drastis. Pekerjaan yang dulu memakan berminggu-minggu kini masuk akal untuk dikerjakan oleh tim kecil.
+3. Jembatan ke Subbab 2: Karena janji kecepatan itulah, pintu masuk paling populer bagi hampir semua developer dan tim adalah cara termudah—mengetik instruksi singkat dan membiarkan AI langsung menghasilkan kode (vibe coding).
+-->
+
+## 2. Ilusi Kecepatan di Jam Pertama
 
 <!--
 TARGET: ~900 kata
-Fokus: Membedah mekanisme mengapa vibe coding cepat di awal tapi melambat drastis saat kompleksitas naik.
+Fokus: Membedah mekanisme mengapa vibe coding sangat memukau untuk prototipe, tetapi melambat drastis saat proyek nyata membesar.
 Kerangka alur argumen:
-1. Mengapa vibe coding sangat efektif untuk prototipe & eksplorasi ide (validasi visual cepat, biaya eksperimen rendah, tidak ada beban kompatibilitas).
-2. Titik balik saat proyek mulai nyata: aturan bisnis bercabang, banyak berkas saling bergantung, ada data pengguna dan state yang harus dijaga.
-3. Tiga gejala klasik saat vibe coding mulai mentok (ilustrasikan dengan contoh mikro bervariasi, mis. validasi form/diskon, hak akses peran, atau alur notifikasi):
-   - Asumsi liar AI: karena konteks tidak tertulis, AI menebak aturan bisnis yang paling "umum" tapi keliru untuk kasus kita.
-   - Regresi berantai: memperbaiki satu bug lewat prompt malah merusak fitur lain yang sebelumnya sudah benar.
-   - Lingkaran revisi & kelelahan review: waktu yang dihemat saat mengetik kode habis untuk mengecek ulang, memperbaiki hasil, dan menebak perubahan mana yang aman.
+1. Mengapa vibe coding tetap unggul untuk prototipe & eksplorasi ide (validasi visual cepat, biaya eksperimen rendah, belum ada beban kompatibilitas data).
+2. Titik balik saat proyek mulai nyata: aturan bisnis bercabang, banyak berkas saling bergantung, dan ada state serta data pengguna yang tidak boleh rusak.
+3. Tiga gejala klasik saat vibe coding mentok (ilustrasikan dengan contoh mikro bervariasi, mis. aturan diskon/validasi form, hak akses peran, atau alur notifikasi):
+   - Asumsi liar AI: karena konteks dan aturan bisnis tidak tertulis, AI menebak pola paling "umum" yang keliru untuk kasus kita.
+   - Regresi berantai: memperbaiki satu bug lewat prompt ad-hoc malah merusak fitur lain yang sebelumnya sudah berjalan baik.
+   - Lingkaran revisi & kelelahan review: waktu yang dihemat saat mengetik kode habis untuk mengecek ulang, menambal hasil, dan menebak perubahan mana yang aman.
+4. Jembatan ke Subbab 3: Masalahnya bukan pada kemampuan model AI menulis kode, melainkan ketidaksesuaian cara kerja—kita mulai menyerahkan tugas besar, tetapi masih memakai kebiasaan instruksi singkat.
 -->
 
 ```mermaid
@@ -44,18 +55,6 @@ flowchart LR
 ```
 
 <!-- Catatan: Diagram di atas boleh Anda sesuaikan label atau alurnya agar pas dengan narasi yang Anda tulis. -->
-
-## 2. Ketika AI Mengubah Kalkulasi Tim Kecil
-
-<!--
-TARGET: ~700 kata
-Fokus: Dampak ekonomi & skala kerja AI terhadap tim kecil secara umum (bukan studi kasus spesifik kantor).
-Kerangka alur argumen:
-1. Realitas lama tim kecil (mis. 2–5 orang): banyak pekerjaan penting yang terus ditunda—merapikan sistem warisan (legacy), mengganti proses manual/spreadsheet jadi aplikasi, atau membangun modul pendukung—karena biaya dan risiko pengerjaannya terlalu tinggi dibanding kapasitas tim.
-2. Pergeseran kalkulasi: coding agent memangkas biaya dan waktu implementasi kode secara drastis. Pekerjaan yang dulu butuh berminggu-minggu kini bisa dicapai jauh lebih cepat.
-3. Jebakan dari kalkulasi baru ini: kecepatan produksi kode tidak otomatis menurunkan kompleksitas sistem. Tanpa disiplin rekayasa yang sepadan, tim kecil hanya memproduksi utang teknis lebih cepat.
-4. Kesimpulan subbab: peluang besar tim kecil di era AI hanya bisa dipetik jika cara kerjanya naik kelas dari sekadar prompt cepat ke alur kerja yang terkendali.
--->
 
 ## 3. Dari Asisten ke Pemegang Tugas
 
@@ -81,7 +80,7 @@ Kerangka alur argumen:
 ## 4. Empat Prinsip Pembagian Peran Manusia dan AI
 
 <!--
-TARGET: ~700 kata
+TARGET: ~750 kata
 Fokus: Menetapkan batas tanggung jawab yang sehat agar AI tetap jadi pengungkit, bukan sumber masalah baru.
 Kerangka 4 prinsip (bahas masing-masing + luruskan miskonsepsi yang sering muncul di tim):
 1. Manusia menentukan *apa* yang dibangun (arah produk, prioritas, batasan bisnis, dan definisi "selesai").
@@ -93,7 +92,7 @@ Kerangka 4 prinsip (bahas masing-masing + luruskan miskonsepsi yang sering muncu
 ## 5. Ringkasan dan Poin Kunci
 
 <!--
-TARGET: ~200 kata
+TARGET: ~250 kata
 Fokus: Penutup padat + jembatan mulus ke Bab 2 (Spec-Driven Development).
 - 3–5 poin kunci yang merangkum Bab 1 (bisa berupa daftar singkat atau paragraf penutup).
 - Pertanyaan transisi ke Bab 2: Jika instruksi singkat tidak cukup untuk mengendalikan AI di Fase 2 dan 3, lalu seperti apa bentuk aturan main tertulis yang efektif sebelum satu baris kode pun dibuat?
