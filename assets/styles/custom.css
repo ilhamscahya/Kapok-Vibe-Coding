@@ -1,5 +1,9 @@
 /* Custom styles for Kapok Vibe Coding */
 
+:root {
+  --kvc-muted: color-mix(in srgb, var(--body-font-color) 65%, transparent);
+}
+
 /* --- Reading Progress Bar --- */
 .reading-progress {
   position: fixed;
@@ -19,13 +23,62 @@
   transition: width 80ms linear;
 }
 
-/* --- Theme Toggle Button --- */
-.landing-toolbar {
-  display: flex;
-  justify-content: flex-end;
-  margin-bottom: 1rem;
+/* --- Landing Page Layout & Unified Header --- */
+.book-layout-landing .book-page {
+  max-width: 58rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 2.5rem;
 }
 
+.book-layout-landing .book-header {
+  margin-bottom: 2rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.landing-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+
+.landing-brand {
+  flex: 0 0 auto;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--body-font-color);
+  text-decoration: none;
+}
+
+.landing-brand:hover {
+  color: var(--color-link);
+}
+
+.landing-header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+}
+
+.book-layout-landing .book-header nav > ul {
+  margin-bottom: 0;
+  align-items: center;
+}
+
+.book-layout-landing .book-header nav > ul a {
+  padding: 0.25rem 0;
+  color: var(--body-font-color);
+}
+
+.book-layout-landing .book-header nav > ul a:hover {
+  color: var(--color-link);
+  opacity: 1;
+}
+
+/* --- Theme Toggle Button --- */
 .sidebar-theme-toggle {
   margin-top: 1.5rem;
   padding-top: 1rem;
@@ -35,15 +88,17 @@
 .theme-toggle-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.4rem 0.75rem;
-  font-size: 0.85rem;
+  gap: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.82rem;
   font-family: inherit;
+  line-height: 1.3;
   color: var(--body-font-color);
   background: var(--gray-100);
   border: 1px solid var(--gray-200);
   border-radius: 6px;
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -54,6 +109,7 @@
 .sidebar-theme-toggle .theme-toggle-btn {
   width: 100%;
   justify-content: center;
+  padding: 0.45rem 0.75rem;
 }
 
 /* --- Chapter Metadata & Breadcrumb --- */
@@ -64,20 +120,21 @@
   justify-content: space-between;
   gap: 0.5rem 1rem;
   padding-bottom: 0.85rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
   border-bottom: 1px solid var(--gray-200);
   font-size: 0.85rem;
-  color: var(--gray-500);
+  color: var(--kvc-muted);
 }
 
 .chapter-breadcrumb {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.4rem;
 }
 
 .chapter-breadcrumb a {
+  flex: 0 0 auto;
   color: var(--color-link);
   text-decoration: none;
 }
@@ -87,7 +144,7 @@
 }
 
 .chapter-breadcrumb-sep {
-  opacity: 0.6;
+  opacity: 0.55;
 }
 
 .chapter-breadcrumb-current {
@@ -120,7 +177,7 @@
   border: 1px solid var(--gray-200);
   border-radius: 4px;
   cursor: pointer;
-  opacity: 0.75;
+  opacity: 0.8;
   transition: opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
   z-index: 2;
 }
@@ -140,32 +197,40 @@
   color: var(--color-accent-tip);
 }
 
-/* --- Reading Comfort Typography --- */
-.book-article {
+/* --- Reading Comfort Typography (Docs Pages Only) --- */
+.book-type-docs .book-article {
   line-height: 1.75;
 }
 
-.book-article h2 {
+.book-type-docs .book-article h1 {
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.book-type-docs .book-article h2 {
+  font-weight: 600;
   margin-top: 2.25rem;
-  padding-bottom: 0.3rem;
+  padding-bottom: 0.35rem;
   border-bottom: 1px solid var(--gray-200);
 }
 
-.book-article h3 {
+.book-type-docs .book-article h3 {
+  font-weight: 600;
   margin-top: 1.75rem;
 }
 
-.book-article p,
-.book-article li {
+.book-type-docs .book-article p,
+.book-type-docs .book-article li {
   line-height: 1.75;
 }
 
-.book-article pre {
+.book-type-docs .book-article pre {
   border-radius: 6px;
   padding-right: 4rem;
 }
 
-.book-article blockquote {
+.book-type-docs .book-article blockquote.book-hint {
+  padding: 0.85rem 1.15rem;
   border-radius: 0 6px 6px 0;
 }
 
@@ -186,20 +251,20 @@
 }
 
 .hero-cover {
-  width: 150px;
+  width: 155px;
   max-width: 100%;
   height: auto;
-  border-radius: 6px;
+  border-radius: 8px;
   border: 1px solid var(--gray-200);
   padding: 3px;
   background: var(--body-background);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
   flex-shrink: 0;
 }
 
 @media screen and (max-width: 599px) {
   .hero-cover {
-    width: 120px;
+    width: 125px;
   }
 }
 
@@ -210,8 +275,8 @@
 
 .hero-badge {
   display: inline-block;
-  margin-bottom: 0.6rem;
-  padding: 0.2rem 0.6rem;
+  margin-bottom: 0.65rem;
+  padding: 0.2rem 0.65rem;
   font-size: 0.78rem;
   font-weight: 500;
   color: var(--color-link);
@@ -220,42 +285,73 @@
   border-radius: 999px;
 }
 
-.hero-content h1 {
-  margin: 0 0 0.35rem 0;
-  font-size: clamp(1.5rem, 4vw, 2rem);
+.markdown .hero-content h1 {
+  margin: 0 0 0.4rem 0;
+  font-size: clamp(1.6rem, 4vw, 2.15rem);
+  font-weight: 700;
   line-height: 1.2;
 }
 
-.hero-content p {
-  margin: 0 0 1.1rem 0;
-  opacity: 0.85;
-  font-size: 1rem;
+.markdown .hero-content p {
+  margin: 0 0 1.2rem 0;
+  color: var(--kvc-muted);
+  font-size: 1.05rem;
 }
 
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.65rem;
+  align-items: center;
+  gap: 0.75rem;
 }
 
-.hero-btn-secondary {
+.markdown .hero-actions a.book-btn[href],
+.markdown .hero-actions a.book-btn[href]:visited {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1.15rem;
+  line-height: 1.4;
+  font-weight: 500;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.markdown .hero-actions a.book-btn.hero-btn-primary[href],
+.markdown .hero-actions a.book-btn.hero-btn-primary[href]:visited {
+  background: var(--color-link);
+  color: var(--body-background);
+  border: 1px solid var(--color-link);
+}
+
+.markdown .hero-actions a.book-btn.hero-btn-primary[href]:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.markdown .hero-actions a.book-btn.hero-btn-secondary[href],
+.markdown .hero-actions a.book-btn.hero-btn-secondary[href]:visited {
   background: transparent;
   color: var(--body-font-color);
-  border-color: var(--gray-200);
+  border: 1px solid var(--gray-200);
 }
 
-.hero-btn-secondary:hover {
+.markdown .hero-actions a.book-btn.hero-btn-secondary[href]:hover {
   background: var(--gray-100);
+  text-decoration: none;
 }
 
 /* --- Landing Sections & Content Cards Grid --- */
 .landing-section {
-  margin-top: 2.25rem;
+  margin-top: 2.5rem;
 }
 
-.landing-section > h2 {
+.markdown .landing-section > h2 {
   margin: 0 0 1rem 0;
   font-size: 1.25rem;
+  font-weight: 600;
   border-bottom: none;
   padding-bottom: 0;
 }
@@ -283,16 +379,17 @@
   padding: 1.25rem 1.35rem;
 }
 
-.info-card h3 {
+.markdown .info-card h3 {
   margin: 0 0 0.6rem 0;
   font-size: 1.05rem;
+  font-weight: 600;
 }
 
-.info-card p {
+.markdown .info-card p {
   margin: 0 0 0.65rem 0;
 }
 
-.info-card p:last-child {
+.markdown .info-card p:last-child {
   margin-bottom: 0;
 }
 
@@ -334,29 +431,31 @@
   margin-bottom: 0.25rem;
 }
 
-.toc-part-header h3 {
+.markdown .toc-part-header h3 {
   margin: 0 0 0.25rem 0;
   font-size: 1.05rem;
+  font-weight: 600;
 }
 
-.toc-part-desc {
+.markdown .toc-part-desc {
   margin: 0;
   font-size: 0.88rem;
-  opacity: 0.8;
+  color: var(--kvc-muted);
 }
 
-.toc-chapter-list {
+.markdown ul.toc-chapter-list {
   list-style: none;
   margin: 0;
   padding: 0;
+  padding-inline-start: 0;
 }
 
 .toc-section-heading {
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.03em;
-  color: var(--gray-500);
+  color: var(--kvc-muted);
   margin: 1rem 0 0.35rem 0;
 }
 
@@ -368,7 +467,9 @@
   border-top: none;
 }
 
-.toc-chapter-link {
+.markdown .toc-chapter-link,
+.markdown a.toc-chapter-link[href],
+.markdown a.toc-chapter-link[href]:visited {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -378,20 +479,24 @@
   color: var(--body-font-color);
 }
 
-a.toc-chapter-link:hover .toc-chapter-title {
+.markdown a.toc-chapter-link[href]:hover {
+  text-decoration: none;
+}
+
+.markdown a.toc-chapter-link[href]:hover .toc-chapter-title {
   color: var(--color-link);
   text-decoration: underline;
 }
 
 .toc-chapter-item.is-upcoming .toc-chapter-title {
-  opacity: 0.65;
+  color: var(--kvc-muted);
 }
 
 .toc-badge {
   flex-shrink: 0;
   font-size: 0.72rem;
   font-weight: 500;
-  padding: 0.15rem 0.5rem;
+  padding: 0.15rem 0.55rem;
   border-radius: 999px;
   border: 1px solid var(--gray-200);
 }
@@ -402,14 +507,14 @@ a.toc-chapter-link:hover .toc-chapter-title {
 }
 
 .toc-badge-soon {
-  color: var(--gray-500);
+  color: var(--kvc-muted);
   background: var(--body-background);
 }
 
-.toc-empty-note {
+.markdown .toc-empty-note {
   margin: 0.85rem 0 0 0;
   padding-top: 0.75rem;
   border-top: 1px dashed var(--gray-200);
   font-size: 0.88rem;
-  opacity: 0.8;
+  color: var(--kvc-muted);
 }
