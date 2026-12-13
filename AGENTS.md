@@ -47,3 +47,11 @@ Always run `hugo --gc --minify` after editing templates, config, styles, or cont
 - **Links & Subpath Safety**: The site is hosted at a subpath (`/Kapok-Vibe-Coding/`). Avoid hardcoded root-relative `/...` links in raw HTML; use relative paths or Markdown links (`BookPortableLinks: 'warning'` checks them at build time).
 - **HTML in Markdown**: `markup.goldmark.renderer.unsafe` is enabled in `hugo.yaml`, allowing inline HTML and shortcodes (Mermaid, KaTeX, `hugo-book` hints/tabs/buttons) when needed.
 - **Styling**: Add reusable classes in `assets/styles/custom.css` using `hugo-book` CSS variables (`--gray-100`, `--gray-200`, `--body-background`, `--body-font-color`, etc.) so layouts work cleanly in both light and dark modes (`BookTheme: "auto"`).
+
+## Co-Authoring & Editorial Role
+
+Follow `editorial/book-blueprint.md` for editorial positioning, target audience, and tone, with these strict working agreements:
+
+- **Author writes the prose drafts**: The author (user) writes the actual chapter drafts in `content/docs/`. Do **not** ghostwrite full prose sections unless explicitly requested.
+- **Agent provides structure, guidance, and review**: Focus on giving chapter/section frameworks, outlines, guiding questions, brainstormed angles, visual scaffolds (tables, Mermaid diagrams), editorial audits (`egm-comprehension`, `egm-style`), and light polishing (`humanizer`) that preserve the author's own voice.
+- **Strict separation from day job**: Keep all book content general, universal, and completely independent from the author's workplace projects, internal taxonomies (e.g., proprietary level numbering), timelines, or case studies. Use varied generic micro-examples or well-known public frameworks instead.
