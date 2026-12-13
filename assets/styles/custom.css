@@ -1,5 +1,174 @@
 /* Custom styles for Kapok Vibe Coding */
 
+/* --- Reading Progress Bar --- */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--color-link);
+  transition: width 80ms linear;
+}
+
+/* --- Theme Toggle Button --- */
+.landing-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.sidebar-theme-toggle {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-200);
+}
+
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  font-family: inherit;
+  color: var(--body-font-color);
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.theme-toggle-btn:hover {
+  background: var(--gray-200);
+}
+
+.sidebar-theme-toggle .theme-toggle-btn {
+  width: 100%;
+  justify-content: center;
+}
+
+/* --- Chapter Metadata & Breadcrumb --- */
+.chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--gray-200);
+  font-size: 0.85rem;
+  color: var(--gray-500);
+}
+
+.chapter-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.chapter-breadcrumb a {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+.chapter-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.chapter-breadcrumb-sep {
+  opacity: 0.6;
+}
+
+.chapter-breadcrumb-current {
+  color: var(--body-font-color);
+  font-weight: 500;
+}
+
+.chapter-reading-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+/* --- Code Block Copy Button --- */
+.code-block-wrapper {
+  position: relative;
+}
+
+.code-copy-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+  font-family: inherit;
+  line-height: 1.4;
+  color: var(--body-font-color);
+  background: var(--body-background);
+  border: 1px solid var(--gray-200);
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+  z-index: 2;
+}
+
+.code-block-wrapper:hover .code-copy-btn,
+.code-copy-btn:focus-visible {
+  opacity: 1;
+}
+
+.code-copy-btn:hover {
+  background: var(--gray-100);
+}
+
+.code-copy-btn.is-copied {
+  opacity: 1;
+  border-color: var(--color-accent-tip);
+  color: var(--color-accent-tip);
+}
+
+/* --- Reading Comfort Typography --- */
+.book-article {
+  line-height: 1.75;
+}
+
+.book-article h2 {
+  margin-top: 2.25rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.book-article h3 {
+  margin-top: 1.75rem;
+}
+
+.book-article p,
+.book-article li {
+  line-height: 1.75;
+}
+
+.book-article pre {
+  border-radius: 6px;
+  padding-right: 4rem;
+}
+
+.book-article blockquote {
+  border-radius: 0 6px 6px 0;
+}
+
 /* --- Hero Layout --- */
 .hero-wrapper {
   display: flex;
@@ -39,6 +208,18 @@
   min-width: 0;
 }
 
+.hero-badge {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--color-link);
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 999px;
+}
+
 .hero-content h1 {
   margin: 0 0 0.35rem 0;
   font-size: clamp(1.5rem, 4vw, 2rem);
@@ -46,19 +227,46 @@
 }
 
 .hero-content p {
-  margin: 0 0 1rem 0;
+  margin: 0 0 1.1rem 0;
   opacity: 0.85;
   font-size: 1rem;
 }
 
-/* --- Content Cards Grid --- */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.hero-btn-secondary {
+  background: transparent;
+  color: var(--body-font-color);
+  border-color: var(--gray-200);
+}
+
+.hero-btn-secondary:hover {
+  background: var(--gray-100);
+}
+
+/* --- Landing Sections & Content Cards Grid --- */
+.landing-section {
+  margin-top: 2.25rem;
+}
+
+.landing-section > h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
 .info-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.25rem;
-  margin-top: 1.5rem;
+  margin-top: 1.25rem;
   font-size: 0.95rem;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 @media screen and (min-width: 680px) {
@@ -86,4 +294,122 @@
 
 .info-card p:last-child {
   margin-bottom: 0;
+}
+
+/* --- Landing Page Daftar Isi / Book TOC Preview --- */
+.book-toc-preview {
+  margin-top: 0.75rem;
+}
+
+.toc-parts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media screen and (min-width: 720px) {
+  .toc-parts-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.toc-part-card {
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 1.25rem 1.35rem;
+}
+
+.toc-part-header {
+  margin-bottom: 0.85rem;
+}
+
+.toc-part-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-link);
+  margin-bottom: 0.25rem;
+}
+
+.toc-part-header h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.05rem;
+}
+
+.toc-part-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  opacity: 0.8;
+}
+
+.toc-chapter-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-section-heading {
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--gray-500);
+  margin: 1rem 0 0.35rem 0;
+}
+
+.toc-chapter-item {
+  border-top: 1px solid var(--gray-200);
+}
+
+.toc-chapter-item:first-child {
+  border-top: none;
+}
+
+.toc-chapter-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  text-decoration: none;
+  color: var(--body-font-color);
+}
+
+a.toc-chapter-link:hover .toc-chapter-title {
+  color: var(--color-link);
+  text-decoration: underline;
+}
+
+.toc-chapter-item.is-upcoming .toc-chapter-title {
+  opacity: 0.65;
+}
+
+.toc-badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--gray-200);
+}
+
+.toc-badge-live {
+  color: var(--color-accent-tip);
+  border-color: var(--color-accent-tip);
+}
+
+.toc-badge-soon {
+  color: var(--gray-500);
+  background: var(--body-background);
+}
+
+.toc-empty-note {
+  margin: 0.85rem 0 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--gray-200);
+  font-size: 0.88rem;
+  opacity: 0.8;
 }

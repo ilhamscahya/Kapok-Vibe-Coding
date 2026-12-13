@@ -10,9 +10,13 @@ images:
   <img class="hero-cover" src="cover.jpg" alt="Sampul Buku Ngoding Tanpa Halu">
 
   <div class="hero-content">
+    <span class="hero-badge">E-book Terbuka · Ditulis Bertahap</span>
     <h1>Ngoding Tanpa Halu</h1>
     <p>Implementasi Spec Biar AI Gak Halu</p>
-    <a class="book-btn" href="docs/">Baca sekarang</a>
+    <div class="hero-actions">
+      <a class="book-btn" href="docs/">Baca sekarang</a>
+      <a class="book-btn hero-btn-secondary" href="#daftar-isi">Lihat daftar isi</a>
+    </div>
   </div>
 </div>
 
@@ -28,3 +32,23 @@ images:
     <p>Lewat <strong>Spec-Driven Development</strong>, kami menyusun spesifikasi yang jelas sebelum eksekusi bersama AI. Buku ini merekam catatan perjalanan, keberhasilan, dan kegagalan kami.</p>
   </div>
 </div>
+
+<section class="landing-section">
+  <h2>🎯 Untuk Siapa Buku Ini?</h2>
+  <div class="info-grid">
+    <div class="info-card">
+      <h3>Developer &amp; Builder</h3>
+      <p>Untuk kamu yang sudah mencoba <em>AI coding assistant</em> atau <em>coding agent</em>, tapi capek menghadapi hasil yang melenceng, <em>regression</em>, atau revisi berputar-putar.</p>
+    </div>
+
+    <div class="info-card">
+      <h3>Status Penulisan</h3>
+      <p>Buku ini bersifat <strong>terbuka dan gratis</strong> di bawah lisensi CC BY-SA 4.0. Bab-bab baru ditambahkan secara berkala lengkap dengan contoh praktik dan template yang bisa langsung dipakai.</p>
+    </div>
+  </div>
+</section>
+
+<section class="landing-section">
+  <h2>📖 Daftar Isi</h2>
+  {{< book-toc >}}
+</section>

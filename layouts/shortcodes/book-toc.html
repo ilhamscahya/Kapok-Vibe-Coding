@@ -1,0 +1,72 @@
+{{- $roadmap := hugo.Data.roadmap -}}
+<div class="book-toc-preview" id="daftar-isi">
+  {{- if and $roadmap $roadmap.parts -}}
+    <div class="toc-parts-grid">
+      {{- range $roadmap.parts -}}
+        <div class="toc-part-card">
+          <div class="toc-part-header">
+            {{- with .label -}}<span class="toc-part-label">{{ . }}</span>{{- end -}}
+            <h3>{{ .title }}</h3>
+            {{- with .description -}}<p class="toc-part-desc">{{ . }}</p>{{- end -}}
+          </div>
+          <ul class="toc-chapter-list">
+            {{- range .chapters -}}
+              {{- $page := false -}}
+              {{- if .path -}}
+                {{- $page = site.GetPage .path -}}
+              {{- end -}}
+              <li class="toc-chapter-item {{ if $page }}is-published{{ else }}is-upcoming{{ end }}">
+                {{- if $page -}}
+                  <a href="{{ $page.RelPermalink }}" class="toc-chapter-link">
+                    <span class="toc-chapter-title">{{ .title }}</span>
+                    <span class="toc-badge toc-badge-live">Tersedia</span>
+                  </a>
+                {{- else -}}
+                  <span class="toc-chapter-link">
+                    <span class="toc-chapter-title">{{ .title }}</span>
+                    <span class="toc-badge toc-badge-soon">Segera hadir</span>
+                  </span>
+                {{- end -}}
+              </li>
+            {{- end -}}
+          </ul>
+        </div>
+      {{- end -}}
+    </div>
+  {{- else -}}
+    {{- $docs := site.GetPage "/docs" -}}
+    {{- if $docs -}}
+      <div class="toc-part-card">
+        <ul class="toc-chapter-list">
+          <li class="toc-chapter-item is-published">
+            <a href="{{ $docs.RelPermalink }}" class="toc-chapter-link">
+              <span class="toc-chapter-title">{{ $docs.Title }}</span>
+              <span class="toc-badge toc-badge-live">Tersedia</span>
+            </a>
+          </li>
+          {{- range $docs.Pages.ByWeight -}}
+            {{- if .IsSection -}}
+              <li class="toc-section-heading">{{ .Title }}</li>
+              {{- range .Pages.ByWeight -}}
+                <li class="toc-chapter-item is-published">
+                  <a href="{{ .RelPermalink }}" class="toc-chapter-link">
+                    <span class="toc-chapter-title">{{ .Title }}</span>
+                    <span class="toc-badge toc-badge-live">Tersedia</span>
+                  </a>
+                </li>
+              {{- end -}}
+            {{- else -}}
+              <li class="toc-chapter-item is-published">
+                <a href="{{ .RelPermalink }}" class="toc-chapter-link">
+                  <span class="toc-chapter-title">{{ .Title }}</span>
+                  <span class="toc-badge toc-badge-live">Tersedia</span>
+                </a>
+              </li>
+            {{- end -}}
+          {{- end -}}
+        </ul>
+        <p class="toc-empty-note">Bab-bab baru sedang disusun dan akan otomatis muncul di daftar isi ini begitu dipublikasikan.</p>
+      </div>
+    {{- end -}}
+  {{- end -}}
+</div>

@@ -1,0 +1,28 @@
+{{- if eq .Layout "landing" -}}
+<div class="landing-toolbar">
+  <button type="button" class="theme-toggle-btn" data-theme-toggle aria-label="Ganti tema tampilan">
+    <span class="theme-toggle-icon" aria-hidden="true"></span>
+    <span class="theme-toggle-label">Tema</span>
+  </button>
+</div>
+{{- else if eq .Section "docs" -}}
+<div class="reading-progress" aria-hidden="true">
+  <div class="reading-progress-bar" id="reading-progress-bar"></div>
+</div>
+<div class="chapter-meta">
+  <nav class="chapter-breadcrumb" aria-label="Breadcrumb">
+    {{- range .Ancestors.Reverse -}}
+      <a href="{{ .RelPermalink }}">{{ if .IsHome }}Beranda{{ else }}{{ .Title }}{{ end }}</a>
+      <span class="chapter-breadcrumb-sep" aria-hidden="true">/</span>
+    {{- end -}}
+    <span class="chapter-breadcrumb-current" aria-current="page">{{ .Title }}</span>
+  </nav>
+  {{- if gt .WordCount 0 -}}
+  <div class="chapter-reading-time">
+    <span>~{{ .ReadingTime }} menit baca</span>
+    <span aria-hidden="true">·</span>
+    <span>{{ .WordCount }} kata</span>
+  </div>
+  {{- end -}}
+</div>
+{{- end -}}
