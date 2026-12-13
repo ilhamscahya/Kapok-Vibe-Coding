@@ -1,0 +1,54 @@
+parts:
+  - label: Pengantar
+    title: Mulai dari Sini
+    description: Latar belakang penulisan buku dan cara membacanya.
+    chapters:
+      - title: Pengantar
+        path: /docs
+
+  - label: Bagian I
+    title: "Pergeseran Cara Kerja: Dari Asisten ke Pemegang Tugas"
+    description: Mengapa vibe coding rapuh di proyek nyata dan bagaimana Spec-Driven Development mengubah alur kerja.
+    chapters:
+      - title: "Bab 1: Mengapa Vibe Coding Mentok di Proyek Nyata"
+        path: /docs/bagian-1/bab-01-mengapa-vibe-coding-mentok
+      - title: "Bab 2: Spec-Driven Development — Menulis Aturan Main Sebelum Kode"
+        path: /docs/bagian-1/bab-02-spec-driven-development
+
+  - label: Bagian II
+    title: "Membangun Fondasi & Spesifikasi yang Tegas"
+    description: Menyusun Konstitusi Proyek, menulis konteks yang jernih, dan mencegah konflik kerja paralel.
+    chapters:
+      - title: "Bab 3: Konstitusi Proyek dan Seni Menulis Konteks"
+        path: /docs/bagian-2/bab-03-konstitusi-dan-konteks
+      - title: "Bab 4: Klarifikasi, Decision Log, dan Pencegahan Konflik Paralel"
+        path: /docs/bagian-2/bab-04-klarifikasi-dan-decision-log
+
+  - label: Bagian III
+    title: "Orkestrasi Agent, Pemeriksaan Hasil, dan Dinamika Tim"
+    description: Merancang tim agent, menjaga kualitas lewat manusia, serta mengelola peran cair dan beban kognitif.
+    chapters:
+      - title: "Bab 5: Menyusun Tim Agent dan Arsitektur Alur Kerja"
+        path: /docs/bagian-3/bab-05-tim-agent-dan-arsitektur
+      - title: "Bab 6: Bagian Manusia — Visi, Keputusan, Selera, dan Strategi Review"
+        path: /docs/bagian-3/bab-06-bagian-manusia-dan-review
+      - title: "Bab 7: Mengelola Tim Paralel, Peran Cair, dan Beban Kognitif"
+        path: /docs/bagian-3/bab-07-tim-paralel-dan-beban-kognitif
+
+  - label: Bagian IV
+    title: "Keamanan, Ekonomi AI, dan Skala Organisasi"
+    description: Kepatuhan UU PDP, pengelolaan biaya token, dan peta jalan adopsi di tim nyata.
+    chapters:
+      - title: "Bab 8: Keamanan Data, Privasi, dan Kepatuhan Regulasi di Indonesia"
+        path: /docs/bagian-4/bab-08-keamanan-data-dan-regulasi
+      - title: "Bab 9: Ekonomi Token, Pemilihan Model, dan Mengukur Nilai Nyata"
+        path: /docs/bagian-4/bab-09-ekonomi-token-dan-nilai
+      - title: "Bab 10: Memulai Adopsi di Tim Anda (Peta Jalan 30 Hari Pertama)"
+        path: /docs/bagian-4/bab-10-peta-jalan-adopsi
+
+  - label: Lampiran
+    title: Kit Template Siap Pakai
+    description: Kumpulan template praktis yang bisa langsung diadaptasi ke repositori kerja Anda.
+    chapters:
+      - title: "Lampiran: Kit Template Siap Pakai"
+        path: /docs/lampiran-template
